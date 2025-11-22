@@ -1,33 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FSD Next.js App
 
-## Getting Started
+A simple [Next.js](https://nextjs.org) project with [Feature-Sliced Design (FSD)](https://feature-sliced.design/) architecture.
 
-First, run the development server:
+## 📁 Project Structure
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```
+src/
+├── app/              # Next.js App Router and global layout
+├── features/         # User-facing features (e.g., Counter)
+├── entities/         # Business domain entities (e.g., Article)
+├── widgets/          # Composite components (e.g., Header)
+├── shared/           # Shared utilities and UI components
+│   ├── ui/          # Reusable UI components
+│   └── lib/         # Utility functions
+└── pages/           # Additional page components
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Prerequisites
+- Node.js 18+ installed
+- npm or yarn package manager
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Installation & Running
 
-## Learn More
+Install dependencies:
+```bash
+npm install
+```
 
-To learn more about Next.js, take a look at the following resources:
+Run the development server:
+```bash
+npm run dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Open [http://localhost:3000](http://localhost:3000) in your browser to see the application.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📚 Features
+
+- **Counter Feature** - Interactive counter with increment, decrement, and reset functionality
+- **Article Entity** - Displays article cards with title, description, author, and date
+- **Header Widget** - Navigation widget with links to Home and About pages
+- **Shared Components** - Reusable Button component with variants
+- **Shared Utilities** - Class name utility function for better style management
+
+## 🏗️ FSD Architecture
+
+This project follows Feature-Sliced Design principles:
+
+- **Layers**: Ordered by abstraction level (app → features → entities → shared)
+- **Slices**: Vertical features that contain related code (counter, article)
+- **Segments**: Horizontal divisions within slices (ui, model, api)
+
+Benefits:
+- Clear code organization
+- Easy to navigate and maintain
+- Scalable for team development
+- Clear separation of concerns
+
+## 📝 Available Scripts
+
+```bash
+npm run dev      # Start development server
+npm run build    # Build for production
+npm run start    # Start production server
+npm run lint     # Run ESLint
+```
+
+## 🎨 Styling
+
+This project uses [Tailwind CSS](https://tailwindcss.com/) for styling, configured with:
+- Responsive design utilities
+- Dark mode support
+- Customizable configuration
+
+## 📖 Learn More
+
+- [Feature-Sliced Design Documentation](https://feature-sliced.design/)
+- [Next.js Documentation](https://nextjs.org/docs)
+- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
+
+## 🤝 Contributing
+
+Feel free to modify this project and add new features following the FSD architecture!
+
+## 📄 License
+
+This project is open source and available under the MIT License.
 
 ## Deploy on Vercel
 
